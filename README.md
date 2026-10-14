@@ -66,17 +66,6 @@ I'm Rutuja, a DevOps & Cloud Engineer based in India 🇮🇳.
 
 </div>
 
----
-
-### 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Rutuja-Naik07/Rutuja-Naik07/output/github-snake.svg" alt="GitHub Contribution Snake" />
-
-</div>
-
----
 
 ### 📫 Connect With Me
 
