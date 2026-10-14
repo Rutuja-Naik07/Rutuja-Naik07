@@ -1,91 +1,89 @@
-# Hi, I'm Rutuja Naik 👋
+# Hi there, I'm Rutuja Naik 👋
 
-🚀 DevOps & Cloud Engineer | AWS | CI/CD | Infrastructure as Code
+### 🚀 DevOps & Cloud Engineer | AWS | Linux | CI/CD
 
-I'm Rutuja, a DevOps & Cloud Engineer based in India 🇮🇳, passionate about building reliable cloud infrastructure, automating deployments, and improving application performance and availability.
+I'm Rutuja, a DevOps & Cloud Engineer based in India 🇮🇳.
 
-I'm building hands-on experience with AWS cloud services, Linux administration, containerization, CI/CD pipelines, Infrastructure as Code (IaC), cloud networking, monitoring, and production-style troubleshooting.
+☁️ Passionate about cloud infrastructure, automation, and DevOps practices.
 
-My background in SQL development and databases also helps me understand application dependencies, data workflows, and infrastructure-related issues.
+🛠️ Working on hands-on AWS and DevOps projects.
 
-# 🛠️ Technical Skills & Tools
+🐳 Exploring Docker, Kubernetes, Jenkins, Terraform, and Ansible.
 
-**☁️ Cloud Platforms**
-- AWS: EC2, S3, IAM, VPC, Subnets, Route Tables, Internet Gateway, NAT Gateway
-- Elastic Load Balancing (ALB/NLB), Auto Scaling Groups
-- RDS, CloudWatch, CloudTrail, Route 53
-- Lambda, ECR, ECS, EKS, Systems Manager (SSM)
+📊 Interested in monitoring, logging, cloud networking, and troubleshooting.
 
-**🐧 Operating Systems & Scripting**
-- Linux: Amazon Linux, Ubuntu, Red Hat
-- Bash/Shell Scripting, Python
-- Process Management, Permissions, Services, Logs, Cron Jobs
-- Troubleshooting CPU, Memory, Disk, and Network Issues
+🗄️ Experienced in SQL and database technologies, with an interest in cloud automation.
 
-**🔄 CI/CD & Version Control**
-- Git, GitHub, GitHub Actions
-- Jenkins, Maven
-- CI/CD Pipeline Automation
-- Build, Test, Deploy, Rollback, and Release Management
+🌱 Currently learning AWS architecture, Infrastructure as Code, CI/CD, and container orchestration.
 
-**🐳 Containers & Orchestration**
-- Docker, Dockerfile, Docker Compose
-- Kubernetes: Pods, Deployments, Services, ConfigMaps, Secrets
-- ReplicaSets, Namespaces, Ingress, Probes, HPA
-- Helm, Amazon EKS, Container Registry Management
+🎯 Goal: Build scalable, secure, and reliable cloud infrastructure.
 
-**🏗️ Infrastructure as Code & Configuration Management**
-- Terraform: Providers, Resources, Variables, Outputs, Modules, State
-- Ansible: Playbooks, Inventory, Roles, Configuration Management
-- Infrastructure Provisioning and Automation
+---
 
-**📊 Monitoring, Logging & Observability**
-- Amazon CloudWatch, CloudWatch Alarms, CloudTrail
-- Prometheus, Grafana
-- Metrics, Dashboards, Alerts, Log Analysis
-- Incident Troubleshooting and Root Cause Analysis (RCA)
+### 🛠️ Tech Stack & Tools
 
-**🌐 Networking & Security**
-- VPC, Public/Private Subnets, Routing, NAT, Internet Gateways
-- DNS, HTTP/HTTPS, TCP/IP, SSH
-- Security Groups, Network ACLs, IAM Roles and Policies
-- TLS/SSL, Least-Privilege Access, Secrets Management
+**Cloud:** AWS, EC2, S3, IAM, VPC, RDS, CloudWatch, ECS, EKS
 
-**🗄️ Databases & Data Tools**
-- MS SQL Server, PostgreSQL, MongoDB
-- SQL, PL/SQL, Query Optimization
-- ETL, SSIS, Power BI
+**Operating Systems:** Linux, Ubuntu, Amazon Linux
 
-**📦 Additional DevOps Tools**
-- Jira, Confluence
-- SonarQube, Nexus Repository
-- AWS Systems Manager, AWS CLI
-- YAML, JSON, Linux troubleshooting utilities
+**DevOps:** Git, GitHub, Jenkins, GitHub Actions, Maven
 
-### 🚀 Projects I'm Building
+**Containers:** Docker, Docker Compose, Kubernetes, Helm
 
-- ☁️ **AWS Infrastructure:** EC2, VPC, S3, RDS, load balancing, and cloud networking.
-- 🔄 **CI/CD Automation:** Automating application build and deployment workflows.
-- 🐳 **Containerization:** Dockerizing applications and deploying containers.
-- 🏗️ **Infrastructure as Code:** Provisioning AWS resources using Terraform.
-- ☸️ **Kubernetes & EKS:** Practicing application deployments, scaling, and service discovery.
-- 📈 **Monitoring & Observability:** Building Prometheus and Grafana dashboards and exploring CloudWatch alarms.
-- 🔐 **Cloud Security:** Practicing IAM, secure networking, access control, and secrets management.
+**Infrastructure as Code:** Terraform, Ansible
 
-### 📚 Currently Learning
+**Monitoring:** Prometheus, Grafana, CloudWatch
 
-AWS Cloud Architecture • Advanced Linux Troubleshooting • Jenkins Pipelines • Terraform Modules • Ansible Automation • Docker • Kubernetes • Helm • Prometheus • Grafana • AWS EKS
+**Scripting:** Bash, Shell Scripting, Python
 
-### 🎯 Career Focus
+**Networking & Security:** TCP/IP, DNS, SSH, Load Balancers, IAM, Security Groups
 
-Developing practical skills for **L2 DevOps Engineer and AWS Cloud Engineer roles**, with a focus on infrastructure automation, CI/CD, container orchestration, monitoring, cloud security, incident response, and troubleshooting.
+**Databases:** MS SQL Server, PostgreSQL, MongoDB
 
-### 📫 Let's Connect
+**Other Tools:** Jira, SonarQube, Nexus, YAML, JSON
 
-- 💼 LinkedIn: [linkedin.com/in/rutuja-naik07](https://linkedin.com/in/rutuja-naik07)
-- 📧 Email: [nhrutuja77@gmail.com](mailto:nhrutuja77@gmail.com)
-- 💻 GitHub: [github.com/Rutuja-Naik07](https://github.com/Rutuja-Naik07)
+---
 
-⭐ Explore my repositories to see my hands-on projects, learning journey, and cloud automation experiments.
+### 🚀 Featured Projects
 
-*Always learning, building, automating, and improving! 🚀*
+- ☁️ AWS Cloud Infrastructure & Networking
+- 🔄 CI/CD Pipeline Automation
+- 🐳 Dockerized Application Deployment
+- 🏗️ AWS Infrastructure Provisioning with Terraform
+- ⚖️ AWS Network Load Balancer (NLB)
+- 📈 Cloud Monitoring with CloudWatch
+- ☸️ Kubernetes Application Deployment
+
+---
+
+### 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Rutuja-Naik07&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rutuja-Naik07&layout=compact&theme=tokyonight" alt="Top Languages" />
+
+</div>
+
+---
+
+### 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Rutuja-Naik07/Rutuja-Naik07/output/github-snake.svg" alt="GitHub Contribution Snake" />
+
+</div>
+
+---
+
+### 📫 Connect With Me
+
+💼 LinkedIn: [Rutuja Naik](https://www.linkedin.com/in/rutuja-naik07/)
+
+📧 Email: [nhrutuja77@gmail.com](mailto:nhrutuja77@gmail.com)
+
+💻 GitHub: [Rutuja-Naik07](https://github.com/Rutuja-Naik07)
+
+⭐ *Keep learning, keep building, and keep automating!*
