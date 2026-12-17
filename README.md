@@ -28,9 +28,9 @@
 </p>
 
 <p align="center">
-  <img src="profile/city-3d.svg" width="100%" alt="Rutuja-Naik07's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Updated daily.">
+  <img src="profile/city-3d.svg?v=2" width="100%" alt="Rutuja-Naik07's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Updated daily.">
 </p>
 
 <p align="center">
-  <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of Rutuja-Naik07's contribution graph and eats the food in them, while every day with contributions stays. Updated daily.">
+  <img src="profile/fish.svg?v=2" width="100%" alt="Fish tank: a fish swims through the empty days of Rutuja-Naik07's contribution graph and eats the food in them, while every day with contributions stays. Updated daily.">
 </p>
