@@ -1,78 +1,36 @@
-# Hi there, I'm Rutuja Naik 👋
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Rutuja Naik. DevOps Engineer / Cloud Engineer / AWS • Terraform • CI/CD.">
+</p>
 
-### 🚀 DevOps & Cloud Engineer | AWS | Linux | CI/CD
+<p align="center">
+  <img src="assets/about.svg" width="100%" alt="I build cloud infrastructure with AWS and Terraform. CI/CD pipelines: Jenkins, GitHub Actions, GitLab. 5 articles published on AWS Builder Center. DevOps / Cloud Engineer with 3.8 years of experience in AWS, Terraform, Docker, Kubernetes, Jenkins and Linux. I build in public — production-style AWS architectures, CI/CD pipelines and technical articles on AWS Builder Center. Right now: open to DevOps / Cloud / SRE roles across India, immediate joiner.">
+</p>
 
-I'm Rutuja, a DevOps & Cloud Engineer based in India 🇮🇳.
+<p align="center">
+  <a href="https://www.linkedin.com/in/rutuja-naik07/"><img src="assets/link-1.svg" width="32%" alt="LinkedIn in/rutuja-naik07"></a>
+  <a href="https://rutuja-naik07.github.io/RutujaNaik_Portfolio"><img src="assets/link-2.svg" width="32%" alt="Portfolio rutuja-naik07.github.io"></a>
+  <a href="https://builder.aws.com/content/3NYE1rxjaCYKNKbNMieaYg6YoB2/muse-launched-in-india-what-personal-ai-agents-mean-for-devops-and-cloud-engineers"><img src="assets/link-3.svg" width="32%" alt="AWS Builder Center 5 articles"></a>
+</p>
 
-☁️ Passionate about cloud infrastructure, automation, and DevOps practices.
+<p align="center">
+  <img src="assets/header-work.svg" width="100%" alt="Featured work">
+</p>
 
-🛠️ Working on hands-on AWS and DevOps projects.
+<p align="center">
+  <a href="https://github.com/Rutuja-Naik07/3-Tier-Using-Terraform"><img src="assets/project-1.svg" width="49%" alt="3-Tier-Using-Terraform: Production-style 3-tier AWS architecture built with Terraform."></a>
+  <a href="https://github.com/Rutuja-Naik07/AWS-ECS-ECR"><img src="assets/project-2.svg" width="49%" alt="AWS-ECS-ECR: Dockerised app deployed to Amazon ECS with ECR and CI/CD."></a>
+  <a href="https://github.com/Rutuja-Naik07/Hosting-Five-Websites-on-One-EC2-Instance-with-Nginx"><img src="assets/project-3.svg" width="49%" alt="Hosting-Five-Websites-on-One-EC2-Instance-with-Nginx: Five websites on one EC2 instance with Nginx, one port each."></a>
+  <a href="https://github.com/Rutuja-Naik07/Project-Netflix-Jenkins-CI-CD"><img src="assets/project-4.svg" width="49%" alt="Project-Netflix-Jenkins-CI-CD: Netflix clone deployed through a Jenkins CI/CD pipeline."></a>
+</p>
 
-🐳 Exploring Docker, Kubernetes, Jenkins, Terraform, and Ansible.
+<p align="center">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: aws, terraform, docker, kubernetes, jenkins, githubactions, linux, bash, py, postgres, mysql, azure">
+</p>
 
-📊 Interested in monitoring, logging, cloud networking, and troubleshooting.
+<p align="center">
+  <img src="profile/city-3d.svg" width="100%" alt="Rutuja-Naik07's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Updated daily.">
+</p>
 
-🗄️ Experienced in SQL and database technologies, with an interest in cloud automation.
-
-🌱 Currently learning AWS architecture, Infrastructure as Code, CI/CD, and container orchestration.
-
-🎯 Goal: Build scalable, secure, and reliable cloud infrastructure.
-
----
-
-### 🛠️ Tech Stack & Tools
-
-**Cloud:** AWS, EC2, S3, IAM, VPC, RDS, CloudWatch, ECS, EKS
-
-**Operating Systems:** Linux, Ubuntu, Amazon Linux
-
-**DevOps:** Git, GitHub, Jenkins, GitHub Actions, Maven
-
-**Containers:** Docker, Docker Compose, Kubernetes, Helm
-
-**Infrastructure as Code:** Terraform, Ansible
-
-**Monitoring:** Prometheus, Grafana, CloudWatch
-
-**Scripting:** Bash, Shell Scripting, Python
-
-**Networking & Security:** TCP/IP, DNS, SSH, Load Balancers, IAM, Security Groups
-
-**Databases:** MS SQL Server, PostgreSQL, MongoDB
-
-**Other Tools:** Jira, SonarQube, Nexus, YAML, JSON
-
----
-
-### 🚀 Featured Projects
-
-- ☁️ AWS Cloud Infrastructure & Networking
-- 🔄 CI/CD Pipeline Automation
-- 🐳 Dockerized Application Deployment
-- 🏗️ AWS Infrastructure Provisioning with Terraform
-- ⚖️ AWS Network Load Balancer (NLB)
-- 📈 Cloud Monitoring with CloudWatch
-- ☸️ Kubernetes Application Deployment
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Rutuja-Naik07&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rutuja-Naik07&layout=compact&theme=tokyonight" alt="Top Languages" />
-
-</div>
-
-
-### 📫 Connect With Me
-
-💼 LinkedIn: [Rutuja Naik](https://www.linkedin.com/in/rutuja-naik07/)
-
-📧 Email: [nhrutuja77@gmail.com](mailto:nhrutuja77@gmail.com)
-
-💻 GitHub: [Rutuja-Naik07](https://github.com/Rutuja-Naik07)
-
-⭐ *Keep learning, keep building, and keep automating!*
+<p align="center">
+  <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of Rutuja-Naik07's contribution graph and eats the food in them, while every day with contributions stays. Updated daily.">
+</p>
